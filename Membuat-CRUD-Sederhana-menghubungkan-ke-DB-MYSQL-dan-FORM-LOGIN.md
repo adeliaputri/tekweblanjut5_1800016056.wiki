@@ -32,13 +32,13 @@ Foldernya :
 
 ![phpmyadmin](https://user-images.githubusercontent.com/62319506/87691430-c1578300-c7b4-11ea-94ed-688b2994d415.JPG)
 
-### Database untuk CRUD
+**Database untuk CRUD**
 
-    ![tbl_user](https://user-images.githubusercontent.com/62319506/87691452-c4eb0a00-c7b4-11ea-9ea3-b3742f9eea54.JPG)
+  ![tbl_user](https://user-images.githubusercontent.com/62319506/87691452-c4eb0a00-c7b4-11ea-9ea3-b3742f9eea54.JPG)
 
-### Database untuk form login
+**Database untuk form login**
 
-    ![db login](https://user-images.githubusercontent.com/62319506/87691477-cb798180-c7b4-11ea-97cd-b20b05c78f77.JPG)
+ ![db login](https://user-images.githubusercontent.com/62319506/87691477-cb798180-c7b4-11ea-97cd-b20b05c78f77.JPG)
 
 
 
@@ -123,14 +123,21 @@ langkah yang dilakukan adalah :
 
 
 Hasil Dari Project yang dibuat
-Tampilan Awal 
-![localhost _ 127 0 0 1 _ user _ tbl_user _ phpMyAdmin 5 0 2 - Personal - Microsoft​ Edge 16_07_2020 23_39_17](https://user-images.githubusercontent.com/62319506/87698765-206dc580-c7be-11ea-9467-3404e15f86fb.png)
+- **Tampilan Awal** 
+![Login - Google Chrome 16_07_2020 23_38_40](https://user-images.githubusercontent.com/62319506/87698785-26fc3d00-c7be-11ea-804d-18ba76a51822.png)
 
-Tampilan setelah Login berhasil
-![Login - Google Chrome 16_07_2020 23_39_05](https://user-images.githubusercontent.com/62319506/87698773-24014c80-c7be-11ea-9969-8e8821c58bb6.png)
-
-Tampilan Ketika Ingin Menambah Data
+- **Tampilan setelah Login berhasil**
 ![Login - Google Chrome 16_07_2020 23_38_49](https://user-images.githubusercontent.com/62319506/87698780-25cb1000-c7be-11ea-8bc7-6061c1e84296.png)
 
-Tampilan ketika Ingin mengedit
-![Login - Google Chrome 16_07_2020 23_38_40](https://user-images.githubusercontent.com/62319506/87698785-26fc3d00-c7be-11ea-804d-18ba76a51822.png)
+- **Tampilan Ketika Ingin Menambah Data**
+![form_input](https://user-images.githubusercontent.com/62319506/87691388-b7ce1b00-c7b4-11ea-9733-fb226fcacdfa.JPG)
+
+- **Tampilan ketika Ingin mengedit**
+![form_edit](https://user-images.githubusercontent.com/62319506/87691484-ce747200-c7b4-11ea-93ab-81ec9ad1a7d6.JPG)
+
+- **Ketika Dilakukan Penghapusan data**
+![Login - Google Chrome 16_07_2020 23_39_05](https://user-images.githubusercontent.com/62319506/87698773-24014c80-c7be-11ea-9969-8e8821c58bb6.png)
+
+Maka Di Database juga akan terhapus
+
+![localhost _ 127 0 0 1 _ user _ tbl_user _ phpMyAdmin 5 0 2 - Personal - Microsoft​ Edge 16_07_2020 23_39_17](https://user-images.githubusercontent.com/62319506/87698765-206dc580-c7be-11ea-9467-3404e15f86fb.png)
