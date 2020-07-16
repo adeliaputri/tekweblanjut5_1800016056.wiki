@@ -12,14 +12,17 @@ Baiklah Langsung saja ke langkah-langkahnya:
 Foldernya :
 1. Config -> didalam folder config terdapat 4 file yang harus kita lakukan modifikasi agar dapat dijalankan. 
   File Pertama **autoload.php**. lakukan modifikasi seperti syntax dibawah ini : 
+
        $autoload['libraries'] = array('database','session'); (berfungsi agar dapat terkoneksi dengan database)
 
        $autoload['helper'] = array('form','url');
 
 
   File Kedua **config.php**. lakukan modifikasi seperti syntax dibawah ini : 
+
        $config['base_url'] = 'http://localhost/namafolderproject/'; 
-      contoh 
+
+      contoh :
        ($config['base_url'] = 'http://localhost/belajarci/'; 
 
   File 
