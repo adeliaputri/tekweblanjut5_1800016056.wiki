@@ -12,26 +12,38 @@ Baiklah Langsung saja ke langkah-langkahnya:
 Foldernya :
 1. Folder Config -> menyimpan file konfigurasi . Didalam folder config terdapat 4 file yang harus kita lakukan modifikasi agar dapat dijalankan. 
 
-  File Pertama **autoload.php**. lakukan modifikasi seperti syntax dibawah ini : 
+ - File Pertama **autoload.php**. lakukan modifikasi seperti syntax dibawah ini : 
 
        $autoload['libraries'] = array('database','session'); (berfungsi agar dapat terkoneksi dengan database)
 
        $autoload['helper'] = array('form','url');
 
 
-  File Kedua **config.php**. lakukan modifikasi seperti syntax dibawah ini : 
+ - File Kedua **config.php**. lakukan modifikasi seperti syntax dibawah ini : 
 
        $config['base_url'] = 'http://localhost/namafolderproject/'; 
 
       contoh :
        ($config['base_url'] = 'http://localhost/belajarci/'; 
 
-  File Ketiga **database.php**. lakukan modifikasi seperti syntax dibawah ini :
+ - File Ketiga **database.php**. lakukan modifikasi seperti syntax dibawah ini :
 
   ![db](https://user-images.githubusercontent.com/62319506/87691479-cc121800-c7b4-11ea-9208-08c3327d9f70.JPG)
 
+![phpmyadmin](https://user-images.githubusercontent.com/62319506/87691430-c1578300-c7b4-11ea-94ed-688b2994d415.JPG)
 
-  File Keempat **routes.php**. pada file route ini kita melakukan arah dari controllernya. ini dilakukan untuk menampilkan file dari contoller yang akan ditampilkan pertama kali . 
+database untuk CRUD
+
+![tbl_user](https://user-images.githubusercontent.com/62319506/87691452-c4eb0a00-c7b4-11ea-9ea3-b3742f9eea54.JPG)
+
+database untuk form login
+
+![db login](https://user-images.githubusercontent.com/62319506/87691477-cb798180-c7b4-11ea-97cd-b20b05c78f77.JPG)
+
+
+
+ - File Keempat **routes.php**. pada file route ini kita melakukan arah dari controllernya. ini dilakukan untuk menampilkan file dari contoller yang 
+    akan ditampilkan pertama kali . 
  
      contoh : $route['default_controller'] = 'login'; 
      ( ini berarti ketika localhost dijalankan maka yang akan ditampilkan adalah controller dengan nama file login )
@@ -109,18 +121,4 @@ langkah yang dilakukan adalah :
 
 
 
-
-
-![phpmyadmin](https://user-images.githubusercontent.com/62319506/87691430-c1578300-c7b4-11ea-94ed-688b2994d415.JPG)
-
-![tbl_user](https://user-images.githubusercontent.com/62319506/87691452-c4eb0a00-c7b4-11ea-9ea3-b3742f9eea54.JPG)
-
-
-![db login](https://user-images.githubusercontent.com/62319506/87691477-cb798180-c7b4-11ea-97cd-b20b05c78f77.JPG)
-
-
-   
-       
-       
-
-
+Hasil Dari Project yang dibuat
