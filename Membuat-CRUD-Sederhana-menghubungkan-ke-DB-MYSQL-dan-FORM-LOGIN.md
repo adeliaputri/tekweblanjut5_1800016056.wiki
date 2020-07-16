@@ -155,7 +155,11 @@ Maka Di Database juga akan terhapus
 
 ![localhost _ 127 0 0 1 _ user _ tbl_user _ phpMyAdmin 5 0 2 - Personal - Microsoft​ Edge 16_07_2020 23_39_17](https://user-images.githubusercontent.com/62319506/87698765-206dc580-c7be-11ea-9467-3404e15f86fb.png)
 
-Catatan :
+
+**Catatan :**
+
 Maaf jika banyak kekurangan dan kesalahan. Dan kesempurnaan hanya milik Allah semata. Sekian dan terima kasih. Semoga Bermanfaat. 
+
 Alhamdulillah
+
 Wassalamu’alaikum Warahmatullahi Wabarakaatuh. 
