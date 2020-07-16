@@ -32,13 +32,13 @@ Foldernya :
 
 ![phpmyadmin](https://user-images.githubusercontent.com/62319506/87691430-c1578300-c7b4-11ea-94ed-688b2994d415.JPG)
 
-database untuk CRUD
+### Database untuk CRUD
 
-![tbl_user](https://user-images.githubusercontent.com/62319506/87691452-c4eb0a00-c7b4-11ea-9ea3-b3742f9eea54.JPG)
+    ![tbl_user](https://user-images.githubusercontent.com/62319506/87691452-c4eb0a00-c7b4-11ea-9ea3-b3742f9eea54.JPG)
 
-database untuk form login
+### Database untuk form login
 
-![db login](https://user-images.githubusercontent.com/62319506/87691477-cb798180-c7b4-11ea-97cd-b20b05c78f77.JPG)
+    ![db login](https://user-images.githubusercontent.com/62319506/87691477-cb798180-c7b4-11ea-97cd-b20b05c78f77.JPG)
 
 
 
@@ -59,6 +59,7 @@ database untuk form login
    ![user2](https://user-images.githubusercontent.com/62319506/87691463-c7e5fa80-c7b4-11ea-9b5b-50c5070696db.JPG)
 
 3. Folder Model -> meyimpan Model, komponen terkait database atau penyimpanan
+
    - Buatlah File untuk menyimpan atau mengkoneksikan antara database dan fungsi yang ada pada controller
      contohnya buatlah sebuah file dengan nama Model_user.php. nama file harus diawali dengan huruf kapitar(besar). pada file model ini lah halaman yang 
      ada kaitan dengan database akan ditampilkan. 
@@ -68,7 +69,7 @@ database untuk form login
 4. Folder View -> meyimpan Views, kompnen tampilan HTML
    - Buatlah file-file yang dibutuhkan. dalam hal ini kita membutuhkan 3 file yaitu : 
 
-      1. list_user.php -  merupakan halaman html yang diperlukan untuk menampilkan sebuah table yang berisi database yang telah ditambahkan baik 
+   1. list_user.php -  merupakan halaman html yang diperlukan untuk menampilkan sebuah table yang berisi database yang telah ditambahkan baik 
          langsung menggunakan mysql atau melalui halaman form input_user atau tambah data.
 
          Codingan file **list_user.php**
@@ -78,7 +79,7 @@ database untuk form login
 
    ![tampilan1](https://user-images.githubusercontent.com/62319506/87691442-c288b000-c7b4-11ea-86ac-c9d3200d2645.JPG)
     
-      2. input_user.php - merupakan halaman html yang diperlukan ketika kita ingin menambahkan data melalui sebuah form
+   2. input_user.php - merupakan halaman html yang diperlukan ketika kita ingin menambahkan data melalui sebuah form
 
         codingan file **input_user.php**
    ![input_user](https://user-images.githubusercontent.com/62319506/87691401-bac90b80-c7b4-11ea-97a7-087cb1eed0f2.JPG)
@@ -86,7 +87,7 @@ database untuk form login
         Tampilannya 
    ![form_input](https://user-images.githubusercontent.com/62319506/87691388-b7ce1b00-c7b4-11ea-9733-fb226fcacdfa.JPG)
 
-      3. edit_user.php - merupakan halaman html yang diperlukan ketika kita ingin melakukan edit atau update data melalui sebuah form
+   3. edit_user.php - merupakan halaman html yang diperlukan ketika kita ingin melakukan edit atau update data melalui sebuah form
 
         codingan file **edit_user.php**
    ![edit_user](https://user-images.githubusercontent.com/62319506/87691483-cd434500-c7b4-11ea-8a73-a0e34222f368.JPG)
@@ -122,3 +123,14 @@ langkah yang dilakukan adalah :
 
 
 Hasil Dari Project yang dibuat
+Tampilan Awal 
+![localhost _ 127 0 0 1 _ user _ tbl_user _ phpMyAdmin 5 0 2 - Personal - Microsoft​ Edge 16_07_2020 23_39_17](https://user-images.githubusercontent.com/62319506/87698765-206dc580-c7be-11ea-9467-3404e15f86fb.png)
+
+Tampilan setelah Login berhasil
+![Login - Google Chrome 16_07_2020 23_39_05](https://user-images.githubusercontent.com/62319506/87698773-24014c80-c7be-11ea-9969-8e8821c58bb6.png)
+
+Tampilan Ketika Ingin Menambah Data
+![Login - Google Chrome 16_07_2020 23_38_49](https://user-images.githubusercontent.com/62319506/87698780-25cb1000-c7be-11ea-8bc7-6061c1e84296.png)
+
+Tampilan ketika Ingin mengedit
+![Login - Google Chrome 16_07_2020 23_38_40](https://user-images.githubusercontent.com/62319506/87698785-26fc3d00-c7be-11ea-804d-18ba76a51822.png)
