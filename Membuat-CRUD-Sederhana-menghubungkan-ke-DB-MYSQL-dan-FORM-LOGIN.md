@@ -57,6 +57,14 @@ gambar
         menggunakan mysql atau melalui halaman form input_user atau tambah data.
 
 ### Menggabungkan dengan FORM LOGIN yang telah dibuat.
+langkah yang dilakukan adalah :
+1. Copy file controller yang ada pada project login yang telah dibuat dan paste di dalam folder controller pada project yang baru.
+2. Kemudian lakukan perubahan pada file **router.php** dimana default controllernya diarahkan ke controller/login.php atau file project form.
+3. Copy Codingan yang terdapat dalam file model di form login. Kemudian paste ke dalam file Model/Model_user.php pada project CRUD . letakkan dibagian atas. seperti pada gambar dibawah ini.
+4. Copy file view/login_view.php ke folder view project CRUD. Jangan lakukan perubahan
+5. Copy Folder Assets kedalam Project CRUD. hal ini bertujuan agar file dari tampilan form login yang dicopy dapat berfungsi dengan baik. Disini form login menggunakan template Bootstrap.
+
+
 
 
 
