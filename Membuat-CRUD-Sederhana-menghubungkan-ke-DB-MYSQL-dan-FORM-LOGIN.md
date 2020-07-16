@@ -10,7 +10,8 @@ Baiklah Langsung saja ke langkah-langkahnya:
 1. Pastikan Pc/Laptop telah terinstall XAMPP, Editor Text, dan Kemudian Codeigniter
 2. Disini Terdapat 4 Folder yang akan sering kita buka dalam pembuatan aplikasi CRUD ini.
 Foldernya :
-1. Config -> didalam folder config terdapat 4 file yang harus kita lakukan modifikasi agar dapat dijalankan. 
+1. Folder Config -> menyimpan file konfigurasi . Didalam folder config terdapat 4 file yang harus kita lakukan modifikasi agar dapat dijalankan. 
+
   File Pertama **autoload.php**. lakukan modifikasi seperti syntax dibawah ini : 
 
        $autoload['libraries'] = array('database','session'); (berfungsi agar dapat terkoneksi dengan database)
@@ -25,6 +26,43 @@ Foldernya :
       contoh :
        ($config['base_url'] = 'http://localhost/belajarci/'; 
 
-  File 
+  File Ketiga **database.php**. lakukan modifikasi seperti syntax dibawah ini :
+
+  Gambar
+
+  File Keempat **routes.php**. pada file route ini kita melakukan arah dari controllernya. ini dilakukan untuk menampilkan file dari contoller yang akan ditampilkan pertama kali . 
+ 
+     contoh : $route['default_controller'] = 'login'; 
+     ( ini berarti ketika localhost dijalankan maka yang akan ditampilkan adalah controller dengan nama file login )
+ 
+
+2. Folder Controller -> berfungsi sebagai komponen pengatur alur program. 
+   - Buatlah File untuk pengontrol program 
+   contohnya buat dengan Nama = User.php. pada file ini kita memasukkan berbagai fungsi yang diperlukan dalam pembuatan CRUD . seperti fungsi Simpan, Edit, Tambah, Hapus. 
+
+gambar. 
+
+
+3. Folder Model -> meyimpan Model, komponen terkait database atau penyimpanan
+   - Buatlah File untuk menyimpan atau mengkoneksikan antara database dan fungsi yang ada pada controller
+   contohnya buatlah sebuah file dengan nama Model_user.php. nama file harus diawali dengan huruf kapitar(besar). pada file model ini lah halaman yang ada kaitan dengan database akan ditampilkan. 
+
+gambar
+
+4. Folder View -> meyimpan Views, kompnen tampilan HTML
+   - Buatlah file-file yang dibutuhkan. dalam hal ini kita membutuhkan 3 file yaitu : 
+     1. edit_user.php - merupakan halaman html yang diperlukan ketika kita ingin melakukan edit atau update data melalui sebuah form
+     2. input_user.php - merupakan halaman html yang diperlukan ketika kita ingin menambahkan data melalui sebuah form
+     3. list_user.php -  merupakan halaman html yang diperlukan untuk menampilkan sebuah table yang berisi database yang telah ditambahkan baik langsung 
+        menggunakan mysql atau melalui halaman form input_user atau tambah data.
+
+### Menggabungkan dengan FORM LOGIN yang telah dibuat.
+
+
+
+
+   
+       
+       
 
 
