@@ -1,3 +1,6 @@
+Assalamu’alaikum Warahmatullahi Wabarakaatuh. 
+Bismillahirrahmanirrahim. Disini saya akan menjelaskan urutan membuat CRUD sederhana.
+
 ### Apa sih CRUD ?
 
 Yuk Simak Penjelasan dibawah ini .
@@ -70,29 +73,34 @@ Foldernya :
    - Buatlah file-file yang dibutuhkan. dalam hal ini kita membutuhkan 3 file yaitu : 
 
    1. list_user.php -  merupakan halaman html yang diperlukan untuk menampilkan sebuah table yang berisi database yang telah ditambahkan baik 
-         langsung menggunakan mysql atau melalui halaman form input_user atau tambah data.
+      langsung menggunakan mysql atau melalui halaman form input_user atau tambah data.
 
-         Codingan file **list_user.php**
+    Codingan file **list_user.php**
+
    ![list_user](https://user-images.githubusercontent.com/62319506/87691403-bb61a200-c7b4-11ea-81d5-5f540d040fc5.JPG)
 
-          Tampilan
+    Tampilan
 
    ![tampilan1](https://user-images.githubusercontent.com/62319506/87691442-c288b000-c7b4-11ea-86ac-c9d3200d2645.JPG)
     
    2. input_user.php - merupakan halaman html yang diperlukan ketika kita ingin menambahkan data melalui sebuah form
 
-        codingan file **input_user.php**
+     Codingan file **input_user.php**
+
    ![input_user](https://user-images.githubusercontent.com/62319506/87691401-bac90b80-c7b4-11ea-97a7-087cb1eed0f2.JPG)
 
-        Tampilannya 
+    Tampilannya 
+
    ![form_input](https://user-images.githubusercontent.com/62319506/87691388-b7ce1b00-c7b4-11ea-9733-fb226fcacdfa.JPG)
 
    3. edit_user.php - merupakan halaman html yang diperlukan ketika kita ingin melakukan edit atau update data melalui sebuah form
 
-        codingan file **edit_user.php**
+     Codingan file **edit_user.php**
+
    ![edit_user](https://user-images.githubusercontent.com/62319506/87691483-cd434500-c7b4-11ea-8a73-a0e34222f368.JPG)
 
-        Tampilannya
+     Tampilannya
+
    ![form_edit](https://user-images.githubusercontent.com/62319506/87691484-ce747200-c7b4-11ea-93ab-81ec9ad1a7d6.JPG)
 
     
@@ -121,23 +129,33 @@ langkah yang dilakukan adalah :
    ![assets](https://user-images.githubusercontent.com/62319506/87691475-cae0eb00-c7b4-11ea-83fa-7d4f3cf7b198.JPG)
 
 
+### Hasil Dari Project yang dibuat
 
-Hasil Dari Project yang dibuat
 - **Tampilan Awal** 
+
 ![Login - Google Chrome 16_07_2020 23_38_40](https://user-images.githubusercontent.com/62319506/87698785-26fc3d00-c7be-11ea-804d-18ba76a51822.png)
 
 - **Tampilan setelah Login berhasil**
+
 ![Login - Google Chrome 16_07_2020 23_38_49](https://user-images.githubusercontent.com/62319506/87698780-25cb1000-c7be-11ea-8bc7-6061c1e84296.png)
 
 - **Tampilan Ketika Ingin Menambah Data**
+
 ![form_input](https://user-images.githubusercontent.com/62319506/87691388-b7ce1b00-c7b4-11ea-9733-fb226fcacdfa.JPG)
 
 - **Tampilan ketika Ingin mengedit**
+
 ![form_edit](https://user-images.githubusercontent.com/62319506/87691484-ce747200-c7b4-11ea-93ab-81ec9ad1a7d6.JPG)
 
 - **Ketika Dilakukan Penghapusan data**
+
 ![Login - Google Chrome 16_07_2020 23_39_05](https://user-images.githubusercontent.com/62319506/87698773-24014c80-c7be-11ea-9969-8e8821c58bb6.png)
 
 Maka Di Database juga akan terhapus
 
 ![localhost _ 127 0 0 1 _ user _ tbl_user _ phpMyAdmin 5 0 2 - Personal - Microsoft​ Edge 16_07_2020 23_39_17](https://user-images.githubusercontent.com/62319506/87698765-206dc580-c7be-11ea-9467-3404e15f86fb.png)
+
+Catatan :
+Maaf jika banyak kekurangan dan kesalahan. Dan kesempurnaan hanya milik Allah semata. Sekian dan terima kasih. Semoga Bermanfaat. 
+Alhamdulillah
+Wassalamu’alaikum Warahmatullahi Wabarakaatuh. 
